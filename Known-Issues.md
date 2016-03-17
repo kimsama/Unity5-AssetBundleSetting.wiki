@@ -21,9 +21,9 @@ Scene을 에셋 번들로 사용하는 경우 동일한 Unity 프로젝트에서
 
 ### 여러 개의 scene을 에셋 번들로 빌드하는 방법에 따른 파일 크기의 차이. 
 
-가정: a, b, c, d, e의 다섯 개의 scene 파일이 있고 이들 scene의 일부 GameObject들은 동일한 텍스쳐 및 메쉬 파일을 공유하고 있다. 텍스쳐 t1, t2  파일을 a, b, c, d, e에서 사용하고 있고 메쉬 데이터 m1, m2, m3, m4 역시 다섯 개의 scene 파일에서 사용한다고 가정. (a 씬 파일에서는 m1 메쉬를 b 씬 파일에서는 m2 메쉬를 c 씬에서는 m1, m2 메쉬를 사용하는 식) 그리고, scene 간에 서로 공유하는 prefab은 없다고 가정. 
+**가정**: a, b, c, d, e의 다섯 개의 scene 파일이 있고 이들 scene의 일부 GameObject들은 동일한 텍스쳐 및 메쉬 파일을 공유하고 있다. 텍스쳐 t1, t2  파일을 a, b, c, d, e에서 사용하고 있고 메쉬 데이터 m1, m2, m3, m4 역시 다섯 개의 scene 파일에서 사용한다고 가정. (a 씬 파일에서는 m1 메쉬를 b 씬 파일에서는 m2 메쉬를 c 씬에서는 m1, m2 메쉬를 사용하는 식) 그리고, scene 간에 서로 공유하는 prefab은 없다고 가정. 
 
-다음의 두 가지 경우에 대한 에셋 번들의 생성을 고려할 수 있다. 
+이들 scene들을 에셋 번들로 생성하는 방법은 다음의 두 가지 경우를 생각할 수 있다. 
 
 1. [a, e] 다섯 개의 scene 파일을 scenebundle이라는 하나의 에셋 번들로 만드는 경우.
 2. [a, e] 다섯 개의 scene 파일을 모두 개별 에셋 번들로 만드는 경우. scenebundle-a, scenebundle-b etc.
@@ -37,4 +37,3 @@ Scene을 에셋 번들로 사용하는 경우 동일한 Unity 프로젝트에서
 
 디바이스상에서 ASSETBUNDLE.LOADFROMMEMORY 호출이 ASSETBUNDLE.LOADFROMFILE 보다 더 많은 메모리를 사용한다는 보고가 있다. 
 * [ASSETBUNDLE.LOADFROMMEMORY USES MORE MEMORY ON DEVICE THAN ASSETBUNDLE.LOADFROMFILE](https://issuetracker.unity3d.com/issues/assetbundle-dot-loadfrommemory-uses-more-memory-on-device-than-assetbundle-dot-loadfromfile)
-
