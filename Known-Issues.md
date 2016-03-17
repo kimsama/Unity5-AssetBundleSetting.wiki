@@ -91,7 +91,7 @@ Build Setting에서 타겟 플랫폼이 iOS(혹은 Andorid)로 설정이 되어 
 ## ETC
 
 iOS에서만 발생하는 메모리 누수에 대한 보고
-[AssetBundle.LoadFromMemoryAsync leak memory](http://answers.unity3d.com/questions/1137151/ios-assetbundleloadfrommemoryasync-leak-memory.html)
+* [AssetBundle.LoadFromMemoryAsync leak memory](http://answers.unity3d.com/questions/1137151/ios-assetbundleloadfrommemoryasync-leak-memory.html)
 
 디바이스상에서 ASSETBUNDLE.LOADFROMMEMORY 호출이 ASSETBUNDLE.LOADFROMFILE 보다 더 많은 메모리를 사용한다는 보고가 있다. 
 * [ASSETBUNDLE.LOADFROMMEMORY USES MORE MEMORY ON DEVICE THAN ASSETBUNDLE.LOADFROMFILE](https://issuetracker.unity3d.com/issues/assetbundle-dot-loadfrommemory-uses-more-memory-on-device-than-assetbundle-dot-loadfromfile)
