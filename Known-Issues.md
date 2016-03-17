@@ -32,9 +32,30 @@ Scene을 에셋 번들로 사용하는 경우 동일한 Unity 프로젝트에서
 
 1의 경우 각 씬마다 중복되는 리소스들에 대한 의존 관계를 고려해서 에셋 번들을 생성하지만 2의 경우에는 리소스들의 의존 관계를 고려하지 않고 씬마다 해당 리소스를 포함시켜 전체 크기는 2의 경우가 1의 경우보다 5배 가량 크다. 
 
-## 플랫폼별 Application.streamingAssetsPath 경로
+## Application.streamingAssetsPath 경로
 
+Uniyt 4.x에서 streamingAssetsPath의 경로가 타겟 플랫폼마다 다른 이유로 아래와 같은 방법을 사용.
 
+``` csharp
+string GetStreamingAssetsPath()
+{
+    if (Application.platform == RuntimePlatform.IPhonePlayer)
+        return Application.dataPath + "/Raw";
+    else if (Application.platform == RuntimePlatform.Android)
+        return "jar:file://" + Application.dataPath + "!/assets/";
+    else
+        return Application.dataPath + "/StreamingAssets";
+}
+```
+
+5.x에서는 더 이상 실행시 플랫폼별로 경로를 지정할 필요가 없도록 변경. 
+
+``` csharp
+string GetStreamingAssetsPath()
+{
+    return Application.streamingAssetsPath;
+}
+```
 
 ## ETC
 
