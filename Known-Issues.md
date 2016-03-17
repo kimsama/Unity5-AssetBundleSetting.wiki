@@ -59,7 +59,7 @@ string GetStreamingAssetsPath()
 
 ## ETC
 
-Unity 5.x에서 새로 변경된 방법으로 에셋 번들을 만드는 경우 에셋 번들의 이름은 소문자로만 생성된다는 점에 주의. Windows에서는 파일 이름의 대소문자 구분이 없으므로 에디터 상에서 로딩시 문제가 없는 경우도 파일 이름의 대소문자 철자 구분으로 iOS 등에서는 파일 읽기가 실패하는 경우가 발생할 수 있기 때문에 에셋 번들 파일 이름에 주의할 것. (이 경우에 한해서는 모두 소문자를 사용하는 것이 마음 편하다)
+Unity 5.x에서 새로 변경된 방법으로 에셋 번들을 만드는 경우 _**에셋 번들의 이름은 소문자로만 생성**_된다는 점에 주의. Windows에서는 파일 이름의 대소문자 구분이 없으므로 에디터 상에서 로딩시 문제가 없는 경우도 파일 이름의 대소문자 철자 구분으로 iOS 등에서는 파일 읽기가 실패하는 경우가 발생할 수 있기 때문에 에셋 번들 파일 이름에 주의할 것. (이 경우에 한해서는 모두 소문자를 사용하는 것이 마음 편하다)
 
 디바이스상에서 ASSETBUNDLE.LOADFROMMEMORY 호출이 ASSETBUNDLE.LOADFROMFILE 보다 더 많은 메모리를 사용한다는 보고가 있다. 
 * [ASSETBUNDLE.LOADFROMMEMORY USES MORE MEMORY ON DEVICE THAN ASSETBUNDLE.LOADFROMFILE](https://issuetracker.unity3d.com/issues/assetbundle-dot-loadfrommemory-uses-more-memory-on-device-than-assetbundle-dot-loadfromfile)
