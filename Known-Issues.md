@@ -34,3 +34,4 @@ Case: a, b, c, d, e의 다섯 개의 scene 파일이 있고 이들 scene의 일�
 
 ## ETC
 
+* [ASSETBUNDLE.LOADFROMMEMORY USES MORE MEMORY ON DEVICE THAN ASSETBUNDLE.LOADFROMFILE](https://issuetracker.unity3d.com/issues/assetbundle-dot-loadfrommemory-uses-more-memory-on-device-than-assetbundle-dot-loadfromfile)
