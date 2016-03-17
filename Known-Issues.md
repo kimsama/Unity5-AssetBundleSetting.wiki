@@ -77,6 +77,17 @@ Build Setting에서 타겟 플랫폼이 iOS(혹은 Andorid)로 설정이 되어 
 
 ([Shader.Find](http://docs.unity3d.com/ScriptReference/Shader.Find.html) 함수의 인자인 _shaderName_은 shader 파일의 파일 이름이 아니라 shader 코드 내의 Shader 이름이라는 점에 주의.)
 
+## ScriptableObject
+
+아래는 Unity 4.x의 내용, 5.x에서도 동일한지는 확인이 필요. 
+
+* ScriptableObject를 상속한 클래스는 에셋번들에 포함되지 않는다. 
+* CollectDependencies을 지정하거나 명시적으로 에셋번들에 넣지 않으면 번들을 읽어 들일 때 _"The referenced script on this Behaviour is missing!"_  경고가 표시
+* 프로젝트의 스크립트는 실행 파일에 항상 포함되는데, ScriptableObject만은 예외인 듯.
+* 에셋번들에 ScriptableObject을 상속한 데이터 등을 포함 할 때 주의할 것.
+* 명시적으로 에셋번들에 넣고 싶을 때는 [MonoScript.FromScriptableObject()](http://docs.unity3d.com/ScriptReference/MonoScript.FromScriptableObject.html)를 사용하는 것도 하나의 방법.
+
+
 ## ETC
 
 디바이스상에서 ASSETBUNDLE.LOADFROMMEMORY 호출이 ASSETBUNDLE.LOADFROMFILE 보다 더 많은 메모리를 사용한다는 보고가 있다. 
