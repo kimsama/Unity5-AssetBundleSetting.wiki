@@ -13,3 +13,7 @@
 1. LZMA형식으로 다운받아서, 압축을 해제
 2. LZ4형식으로 다시 직접 압축하여 원하는 위치에 저장
 3. LoadFromFileAsync등으로 불러온다.
+
+### References
+
+[LZ4 Compression for Asset Bundles](https://docs.google.com/document/d/1XZSLTY54w8hfrU4t5G8FRS8C1jlAWVoXKjDEHJQs6a8/edit#)
