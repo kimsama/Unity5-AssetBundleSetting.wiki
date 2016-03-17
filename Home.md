@@ -1,6 +1,6 @@
 Welcome to the Unity5-AssetBundleSetting wiki!
 
-[Known Issues](https://github.com/kimsama/Unity5-AssetBundleSetting/wiki/Known-Issues) - Note about changes from Unity 5.3.x and some experiments. (_Korean only_)
+[Known Issues](https://github.com/kimsama/Unity5-AssetBundleSetting/wiki/Known-Issues) - Note about changes from Unity 5.3.x and some experiments. (_Koreans only_)
 
 ### Additional Stuffs
 
