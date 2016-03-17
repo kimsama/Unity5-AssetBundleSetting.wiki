@@ -6,6 +6,7 @@
 * 5.3.x 버전부터는 [Caching.compressionEnabled](http://docs.unity3d.com/ScriptReference/Caching-compressionEnabled.html) = true 일때(기본값이 true) LZMA로 받은 파일을 캐쉬로 저장할때 LZ4형식으로 저장
 ** LoadFromCacheOrDownload을 쓰는 경우 에셋번들을 생성시에 LZ4로 압축할 필요는 없다.
 * LZ4압축은 LZMA 보다 일반적으로 50%정도 더 크지만, chunk base compress라서 실시간 decompress가 엄청나게 빠른 것이 특징.
+* LZMA압축 1기가 기준으로 LZ4가 1.6기가, 무압축은 3기가.
 
 ### Application.persistentDataPath에 저장하는 방법
 
