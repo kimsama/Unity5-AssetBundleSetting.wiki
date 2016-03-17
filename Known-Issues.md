@@ -75,6 +75,8 @@ Build Setting에서 타겟 플랫폼이 iOS(혹은 Andorid)로 설정이 되어 
 #endif
 ```
 
+([Shader.Find](http://docs.unity3d.com/ScriptReference/Shader.Find.html) 함수의 인자인 _shaderName_은 shader 파일의 파일 이름이 아니라 shader 코드 내의 Shader 이름이라는 점에 주의.)
+
 ## ETC
 
 디바이스상에서 ASSETBUNDLE.LOADFROMMEMORY 호출이 ASSETBUNDLE.LOADFROMFILE 보다 더 많은 메모리를 사용한다는 보고가 있다. 
