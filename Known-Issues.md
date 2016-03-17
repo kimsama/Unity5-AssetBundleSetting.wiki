@@ -57,6 +57,10 @@ string GetStreamingAssetsPath()
 }
 ```
 
+안드로이드의 경우 apk로 압축된 파일 내에 StreamingAsset 폴더의 파일들이 존재하므로 파일 읽기로는 접근이 안되고 [WWW](http://docs.unity3d.com/ScriptReference/WWW.html)를 사용해야 한다. 
+
+안드로이드에서 SstreamingAssets 폴더의 파일을 Application.persistentDataPath 경로로 옮긴 후 해당 경로에서 파일을 접근하는 방법에 대한 코드는 [여기]()에서 확인 가능.
+
 ## 에셋번들 파일 이름
 
 Unity 5.x에서 새로 변경된 방법으로 에셋 번들을 만드는 경우 _**에셋 번들의 이름은 소문자로만 생성**_된다는 점에 주의. Windows에서는 파일 이름의 대소문자 구분이 없으므로 에디터 상에서 로딩시 문제가 없는 경우도 파일 이름의 대소문자 철자 구분으로 iOS 등에서는 파일 읽기가 실패하는 경우가 발생할 수 있기 때문에 에셋 번들 파일 이름에 주의할 것. (이 경우에 한해서는 모두 소문자를 사용하는 것이 마음 편하다)
