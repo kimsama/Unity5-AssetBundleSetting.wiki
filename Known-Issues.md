@@ -59,7 +59,7 @@ string GetStreamingAssetsPath()
 
 안드로이드의 경우 apk로 압축된 파일 내에 StreamingAsset 폴더의 파일들이 존재하므로 파일 읽기로는 접근이 안되고 [WWW](http://docs.unity3d.com/ScriptReference/WWW.html)를 사용해야 한다. 
 
-안드로이드에서 SstreamingAssets 폴더의 파일을 Application.persistentDataPath 경로로 옮긴 후 해당 경로에서 파일을 접근하는 방법에 대한 코드는 [여기](https://github.com/kimsama/Unity5-AssetBundleSetting/wiki/streamingAssetsPath)에서 확인 가능.
+안드로이드에서 StreamingAssets 폴더의 파일을 [Application.persistentDataPath](http://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) 경로로 옮긴 후 해당 경로에서 파일을 접근하는 방법에 대한 코드는 [여기](https://github.com/kimsama/Unity5-AssetBundleSetting/wiki/streamingAssetsPath)에서 확인 가능.
 
 ## 에셋번들 파일 이름
 
