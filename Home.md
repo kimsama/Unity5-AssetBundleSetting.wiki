@@ -1,6 +1,7 @@
 Welcome to the Unity5-AssetBundleSetting wiki!
 
-[Known Issues](https://github.com/kimsama/Unity5-AssetBundleSetting/wiki/Known-Issues) - Note about changes from Unity 5.3.x and some experiments. (_Koreans only_)
+* [Known Issues](https://github.com/kimsama/Unity5-AssetBundleSetting/wiki/Known-Issues) - Note about changes from Unity 5.3.x and some experiments. (_Koreans only_)
+* [Unity 5.3.x LZ4 Compression](https://github.com/kimsama/Unity5-AssetBundleSetting/wiki/LZ4-Compression) - Note on a new compression method newly provided from Unity 5.3.x.
 
 ### Additional Stuffs
 
