@@ -67,7 +67,7 @@ Unity에서 핑크색 텍스쳐가 표시되는 경우 Material의 문제인 경
 
 Build Setting에서 타겟 플랫폼이 iOS(혹은 Andorid)로 설정이 되어 있는 상태에서 에셋 번들을 동일한 타겟 플랫폼으로 빌드한 후 에셋 번들을 로딩하면 텍스쳐들이 핑크색으로 표시되는데 이 문제는 에디터에서 읽어 들인 에셋 번들의 Shader를 찾지 못해서 발생하는 문제이다. 
 
-아래 코드에서처럼 에디터 상에서는 [Shader.Find](http://docs.unity3d.com/ScriptReference/Shader.Find.html)로 직접 해당 Shader를 찾아서 설정하면 에디터용과 디바이스용의 에셋번들을 일일이 빌드하지 않고도 문제를 해결할 수 있다. 
+아래 코드에서처럼 에디터 상에서는 [Shader.Find](http://docs.unity3d.com/ScriptReference/Shader.Find.html)로 직접 해당 Shader를 찾아서 설정해 주면 에디터와 디바이스와 에셋번들을 일일이 빌드하지 않고도 문제를 해결할 수 있다. 
 ``` csharp
 #if UNITY_EDITOR
     Shader shader = Shader.Find(shaderName);
